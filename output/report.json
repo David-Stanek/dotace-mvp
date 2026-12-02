@@ -1,0 +1,124 @@
+[
+  {
+    "vyzva_nazev": "S-podnik plus - Bezúročný úvěr a záruky pro sociální podnikání",
+    "program": "Operační program Zaměstnanost plus (OPZ+) / Národní rozvojová banka (NRB)",
+    "url": "https://www.nrb.cz/produkt/s-podnik/",
+    "stav_vyzvy": "OTEVRENA",
+    "datum_ukonceni": "30. 06. 2029",
+    "alokace_vyzvy": "400 000 000 Kč",
+    "mira_podpory": "až 90 %",
+    "min_vyse_dotace": "400 000 Kč",
+    "max_vyse_dotace": "25 000 000 Kč",
+    "pripravenost_projektu": "Podnikatelský plán, zakladatelský dokument s principy sociálního podniku, finanční výkazy a rozpočet",
+    "citace_z_textu_vyzvy": "Za sociální podnik se považuje podnik, který přináší společenský prospěch v oblasti zaměstnávání a začleňování osob, znevýhodněných na trhu práce, zaměstnává alespoň 30 % osob znevýhodněných na trhu práce, zapojuje zaměstnance do směřování podniku, reinvestuje alespoň 51 % zisku do svého dalšího rozvoje.",
+    "opravnenost": "SPLNUJE",
+    "uzemni_soulad": true,
+    "duvod_shody": "Žadatel je NNO se sídlem ve Středočeském kraji s cílem rozvíjet sociální podnik. Program S-podnik plus je určen pro subjekty z celé ČR včetně neziskových organizací, spolků a církevních právnických osob, které naplňují principy sociálního podnikání.",
+    "seznam_priloh": [
+      "Podnikatelský plán",
+      "Zakladatelský dokument prokazující veřejně prospěšný cíl a principy sociálního podniku",
+      "Finanční výkazy a rozpočet projektu",
+      "Potvrzení o bezdlužnosti vůči Finančnímu úřadu a ČSSZ",
+      "Výpis z veřejného rejstříku NNO"
+    ],
+    "rizika_a_podminky": [
+      "Jedná se o finanční nástroj (bezúročný úvěr se splatností až 12 let a příspěvkem na poradenství), nikoli o přímou nenávratnou dotaci.",
+      "Povinnost dodržet definici sociálního podniku: zaměstnávat min. 30 % znevýhodněných osob a reinvestovat min. 51 % zisku do rozvoje podniku.",
+      "Z úvěru na provozní výdaje nelze hradit osobní a mzdové náklady, ani refinancovat splátky jiných úvěrů či leasingu."
+    ],
+    "is_new": true,
+    "blizici_se_termin": false,
+    "zdroj_overen_primym_stazenim": true
+  },
+  {
+    "vyzva_nazev": "Dotační program Středočeského kraje na podporu sociální oblasti a sociálních služeb",
+    "program": "Dotační fond Středočeského kraje",
+    "url": "https://stredoceskykraj.cz/web/socialni-oblast/dotace",
+    "stav_vyzvy": "OTEVRENA",
+    "datum_ukonceni": "31. 05. 2027",
+    "alokace_vyzvy": "140 000 000 Kč",
+    "mira_podpory": null,
+    "min_vyse_dotace": null,
+    "max_vyse_dotace": null,
+    "pripravenost_projektu": "Registrace poskytovatele sociálních služeb (zák. č. 108/2006 Sb.) a zařazení do Sítě sociálních služeb Středočeského kraje",
+    "citace_z_textu_vyzvy": "Krajský dotační program a systém návratných finančních výpomocí určený pro NNO a organizace působící v sociální sféře ve Středočeském kraji. Zajišťuje plynulé financování běžných výdajů, mezd a stabilizaci provozu sociálních a integračních služeb v regionu.",
+    "opravnenost": "MOZNA_S_PODMINKOU",
+    "uzemni_soulad": true,
+    "duvod_shody": "Žadatel je NNO působící ve Středočeském kraji, což odpovídá územnímu a právnímu vymezení výzvy. Oprávněnost je však podmíněna tím, že subjekt musí být registrovaným poskytovatelem sociálních služeb dle zákona č. 108/2006 Sb. a být zařazen do krajské sítě sociálních služeb.",
+    "seznam_priloh": [
+      "Pověření / zařazení do Sítě sociálních služeb Středočeského kraje",
+      "Rozpočet běžných výdajů na dané období",
+      "Doklad o oprávnění k poskytování služeb (registr z.č. 108/2006 Sb.)",
+      "Čestné prohlášení o bezdlužnosti vůči kraji a státním orgánům"
+    ],
+    "rizika_a_podminky": [
+      "POZOR – Rozpor typu subjektu a záměru: Žadatel poptává dotaci pro sociální podnik, avšak tato konkrétní krajská výzva financuje pouze registrované sociální služby (dle zákona č. 108/2006 Sb.) zařazené v Krajské síti, nikoli samotné podnikatelské aktivity či zakládání sociálních podniků.",
+      "Nutnost mít schválené pověření k poskytování služeb v Síti sociálních služeb Středočeského kraje.",
+      "Dotace je určena výhradně na neinvestiční provozní výdaje a mzdy spojené s poskytováním sociálních služeb."
+    ],
+    "is_new": true,
+    "blizici_se_termin": false,
+    "zdroj_overen_primym_stazenim": false
+  },
+  {
+    "vyzva_nazev": "OPŽP 79. výzva – Budování infrastruktury potravinových bank",
+    "program": "Operační program Životní prostředí 2021–2027",
+    "url": "https://opzp.cz/dotace/79-vyzva/",
+    "stav_vyzvy": "OTEVRENA",
+    "datum_ukonceni": "04. 01. 2027",
+    "alokace_vyzvy": "200 000 000 Kč",
+    "mira_podpory": "95 %",
+    "min_vyse_dotace": "Není stanoveno",
+    "max_vyse_dotace": "Není stanoveno",
+    "pripravenost_projektu": "Projektová dokumentace a položkový rozpočet stavby/technologie, energetický posudek (při stavebních úpravách), doklad o vlastnictví nebo dlouhodobém nájmu nemovitosti",
+    "citace_z_textu_vyzvy": "Projekty budování infrastruktury potravinových bank mohou předkládat pouze stávající potravinové banky, tedy organizace, které zdarma shromažďují darované potraviny, skladují a přidělují je humanitárním nebo charitativním organizacím... Subjekt musí být v době podání žádosti členem České federace potravinových bank.",
+    "opravnenost": "MOZNA_S_PODMINKOU",
+    "uzemni_soulad": true,
+    "duvod_shody": "Žadatel je NNO ze Středočeského kraje. Výzva pokrývá celé území ČR a umožňuje účast NNO, avšak podmínkou oprávněnosti je fungování subjektu jako potravinová banka a jeho členství v České federaci potravinových bank.",
+    "seznam_priloh": [
+      "Projektová dokumentace a položkový rozpočet stavby/technologie",
+      "Doklad o členství v České federaci potravinových bank",
+      "Doklad o vlastnictví nebo dlouhodobém nájmu nemovitosti",
+      "Energetický posudek (v případě stavebních úprav budov)",
+      "Příloha 20b – Prohlášení ke Zprávě o udržitelnosti projektu SC 1.5",
+      "Kumulativní rozpočet projektu"
+    ],
+    "rizika_a_podminky": [
+      "POZOR – Podmínka zaměření žadatele: Běžný sociální podnik bez statusu potravinové banky a bez členství v České federaci potravinových bank není oprávněným žadatelem.",
+      "Při využití vertikální spolupráce (in-house výjimka) dle § 11 nebo zadání přidružené osobě dle § 155 ZZVZ budou výdaje zařazeny mezi nezpůsobilé.",
+      "Nejzazší datum pro ukončení fyzické realizace projektu je 31. 12. 2029."
+    ],
+    "is_new": true,
+    "blizici_se_termin": false,
+    "zdroj_overen_primym_stazenim": true
+  },
+  {
+    "vyzva_nazev": "Výzva č. 062 OPZ+ Komplexní podpora a rozvoj služeb na sociálně zdravotním pomezí",
+    "program": "Operační program Zaměstnanost plus (OPZ+)",
+    "url": "https://www.esfcr.cz/vyzvy-opz-plus",
+    "stav_vyzvy": "OTEVRENA",
+    "datum_ukonceni": "15. 12. 2026",
+    "alokace_vyzvy": "150 000 000 Kč",
+    "mira_podpory": "až 100 %",
+    "min_vyse_dotace": "Není stanoveno",
+    "max_vyse_dotace": "Není stanoveno",
+    "pripravenost_projektu": "Projektový záměr, detailní popis klíčových aktivit a položkový rozpočet v IS KP21+",
+    "citace_z_textu_vyzvy": "Komplexní podpora a rozvoj služeb na sociálně zdravotním pomezí. Číslo výzvy: 062. Platnost do: 15. 12. 2026 14:00.",
+    "opravnenost": "MOZNA_S_PODMINKOU",
+    "uzemni_soulad": true,
+    "duvod_shody": "Žadatel jako NNO z právního hlediska splňuje oprávněnost příjemce pro OPZ+, avšak zadaný projektový záměr směřuje obecně na sociální podnik, zatímco výzva č. 062 je specificky cílena na integraci a rozvoj služeb na sociálně-zdravotním pomezí. Pro sociální podnikání je určena primárně výzva č. 107 OPZ+.",
+    "seznam_priloh": [
+      "Projektový záměr a detailní popis klíčových aktivit",
+      "Položkový rozpočet projektu v IS KP21+",
+      "Doklad o právní osobnosti žadatele (NNO / spolek / ústav)",
+      "Čestné prohlášení k bezdlužnosti a majetkové struktuře"
+    ],
+    "rizika_a_podminky": [
+      "POZOR – Věcný nesoulad záměru: Záměr žadatele se dotazuje na sociální podnik, avšak výzva 062 je určena na rozvoj služeb na sociálně zdravotním pomezí. Pro zakládání/rozvoj sociálního podniku je vhodnější výzva č. 107 (Podpora sociálního podnikání).",
+      "Termín pro podání žádosti vyprší 15. 12. 2026 ve 14:00."
+    ],
+    "is_new": true,
+    "blizici_se_termin": true,
+    "zdroj_overen_primym_stazenim": true
+  }
+]

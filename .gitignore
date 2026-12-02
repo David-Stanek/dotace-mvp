@@ -1,0 +1,26 @@
+# Tajné klíče a lokální konfigurace (NIKDY NENAHRÁVAT NA GITHUB!)
+.env
+.streamlit/secrets.toml
+
+# Virtuální prostředí Pythonu
+.venv/
+venv/
+ENV/
+
+# Python cache a testovací artefakty
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Logy a lokální SQLite databáze
+logs/*.log
+data/dotace_cache.db
+
+# Systémové soubory (macOS / Windows / IDE)
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.agents/
+
