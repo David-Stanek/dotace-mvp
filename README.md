@@ -2,9 +2,6 @@
 
 Univerzální AI vyhledávač a evaluátor dotačních výzev v České republice. Aplikace přijme profil žadatele a popis projektového záměru, živě prohledá oficiální české a evropské dotační portály, stáhne texty výzev i připojené PDF přílohy a vyhodnotí oprávněnost projektu.
 
-## Ukázka aplikace
-*(Sem přetáhni myší screenshot aplikace a tento řádek smaž)*
-
 ## Co aplikace umí
 * **Živé vyhledávání bez zastaralé databáze:** Dynamicky cílí na 25+ oficiálních dotačních portálů (fondy EU, NPO, ministerstva, státní fondy) a weby všech 14 krajů pomocí Google Search Groundingu s filtrem k aktuálnímu datu.
 * **Čtení primární dokumentace (HTML + PDF):** Přímo stahuje nalezené stránky výzev i připojené PDF přílohy a pravidla pro žadatele.
